@@ -1,2 +1,2 @@
 def wait_test():
-    return 1
+    return 2
